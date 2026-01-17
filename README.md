@@ -1,6 +1,10 @@
 # Audio Frequency Response Calibration
 
-This is a small audio calibration tool I built for my speaker setup.
+This is a small audio calibration tool I built for my speaker setup (Sony CMT-DX400A).
+
+> **Disclaimer:**
+> This is not a scientifically validated tool. I built it mostly to experiment with audio processing and basic calibration, so treat the results as best-effort rather than accurate measurements. If you need something more serious, consider using dedicated calibration tools like Dirac.
+
 
 ## How It Works
 
@@ -14,7 +18,7 @@ The tool generates a logarithmic frequency sweep, plays it through the speakers,
 
 This setup is far from ideal. Measurements were done in a non-treated brick wall room using the built-in microphone on an iPhone, so the data is definitely noisy and room-dependent.
 
-Even with those limitations, the difference is noticeable. Before calibration, the sound was unbalanced and dialogue sounded overly bass-heavy. After applying the generated EQ, vocals became clearer and the overall tonal balance felt more natural.
+Even with those limitations, somehow the difference is noticeable. Before calibration, the sound was unbalanced and dialogue sounded overly bass-heavy. After applying the generated EQ, vocals became clearer and the overall tonal balance felt more natural.
 
 
 
